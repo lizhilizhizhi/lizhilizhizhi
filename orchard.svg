@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 244" width="960" height="244" role="img" aria-label="lzlzzlzzz — pixel lychees over a mountain lake at dusk">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#10152e"/><stop offset=".62" stop-color="#373664"/><stop offset="1" stop-color="#d88194"/></linearGradient>
+ <path id="star" fill="#fff1cd" d="M-1-5h2v4h4v2h-4v4h-2v-4h-4v-2h4z"/>
+ <g id="fruit">
+  <path fill="#291e40" d="M5 0h8v1h2v2h2v3h1v7h-1v3h-2v2h-3v1H6v-1H3v-2H1v-3H0V6h1V3h2V1h2z"/>
+  <path fill="#bd365e" d="M5 1h8v1h2v2h1v2h1v7h-1v2h-2v2h-3v1H6v-1H4v-2H2v-2H1V6h1V4h1V3h2z"/>
+  <path fill="#ff6266" d="M5 1h7v1h2v3h1v5h-2v2h-2v2H5v-1H3v-2H1V6h1V4h1V3h2z"/>
+  <path fill="#ffaf85" d="M5 2h4v1H7v1H5v2H3V4h2zM3 8h2v2H3zM8 5h2v2H8zM11 3h1v1h-1zM6 11h2v1H6z"/>
+  <path fill="#e3405c" d="M6 7h1v2H6zM9 9h2v1H9zM12 6h2v2h-2zM3 12h2v2H3z"/>
+  <path fill="#8b3059" d="M15 10h2v3h-1v2h-2v2h-3v1H7v-1h3v-2h3v-2h2zM7 14h2v1H7z"/>
+ </g>
+</defs>
+<g shape-rendering="crispEdges">
+ <rect width="960" height="244" fill="url(#sky)"/>
+ <g fill="#fcdcc7"><use href="#star" x="66" y="42"/><use href="#star" x="522" y="108"/><use href="#star" x="873" y="52"/><use href="#star" x="607" y="44"/><path d="M167 35h3v3h-3zM398 67h3v3h-3zM463 30h2v2h-2zM569 142h3v3h-3zM912 98h3v3h-3zM822 23h2v2h-2zM22 131h2v2h-2zM318 48h2v2h-2zM649 91h2v2h-2z"/></g>
+ <path fill="#ffc19c" opacity=".55" d="M437 161h67v3h-67zM481 155h36v3h-36zM803 148h96v3h-96zM857 142h61v3h-61z"/>
+ <path fill="#46416d" d="M0 166h46v10h54v8h95v7h164v-6h65v-7h25v-8h23v10h18v6h48v-9h22v-8h18v-8h23v-10h21v9h20v7h30v11h100v-9h43v-7h29v8h31v8h85v66H0z"/>
+ <path fill="#222944" d="M0 170h28v8h31v8h32v8h98v6h132v-5h48v-6h29v8h75v6h118v-5h53v-8h40v-10h24v-10h31v14h85v-6h29v-7h29v-9h28v-10h24v-9h26v101H0z"/>
+ <path fill="#151c34" d="M0 207h960v37H0z"/>
+ <path fill="#75618a" d="M52 214h97v2H52zM301 224h92v2h-92zM425 212h186v3H425zM517 220h53v3h-53zM468 231h80v2h-80zM825 217h86v2h-86z"/>
+ <path fill="#ffa48b" d="M613 209h158v3H613zM655 216h86v3h-86zM702 224h59v2h-59zM671 232h43v2h-43z"/>
+ <g transform="translate(620 12) scale(5)">
+  <path fill="#35233e" d="M10 19v-6h2V9h3V6h4V2h2v6h2v4h2v5h-3v-4h-2V9h-3v2h-3v4h-2v4z"/>
+  <path fill="#ffbd83" d="M11 16v-4h2V9h3V6h3V2h1v5h-3v3h-3v3h-2v3zM20 8h2v4h-1v-2h-1z"/>
+  <path fill="#218879" d="M20 6h3V4h4V3h9v1h4v1h4v2h-3v2h-3v2h-4v1h-7v-1h-3V9h-3z"/>
+  <path fill="#74e3ad" d="M20 6h3V4h4V3h9v1h4v1h4v1H31v1h-7v1h-3z"/>
+  <path fill="#ffedb9" d="M22 7h5V6h7v1h-6v1h-6z"/>
+  <use href="#fruit" x="17" y="12"/><use href="#fruit" x="2" y="16"/>
+ </g>
+</g>
+<g font-family="Menlo,Consolas,monospace"><text x="64" y="78" font-size="16" letter-spacing="3" fill="#8bf5c5">~/lizhilizhizhi</text><text x="60" y="145" font-size="66" font-weight="bold" letter-spacing="-2" fill="#fff4df">lzlzzlzzz<tspan fill="#ff847e">_</tspan></text></g>
+</svg>
