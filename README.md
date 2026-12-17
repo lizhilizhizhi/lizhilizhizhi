@@ -4,6 +4,8 @@
 
 这里是我的代码书架。喜欢用 Go 琢磨算法，也好奇 AI 助手在本地是怎么跑起来的。
 
+[![GitHub 近 365 天贡献次数、活跃天数、最长连续天数和单日最高贡献，薄荷绿小蛇沿日历吃掉活跃日的红色荔枝](./activity.svg)](https://github.com/lizhilizhizhi?tab=overview#year-list-container)
+
 #### 从这三本读起 · Selected forks
 
 | 方向 | 仓库 | 值得翻看的地方 |
