@@ -1,17 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img">
-<title>2025-12-19 — 2026-12-18 · 贡献次数 7，活跃天数 5，最长连续天数 1，单日最高贡献 3</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img">
+<title>2025-12-19 — 2026-12-18 · 累计 Stars 0，Commits 2，PR 0，贡献次数 7，当前连续天数 0，最长连续天数 1，活跃天数 5，单日最高贡献 3</title>
 <style>text{font-family:system-ui,sans-serif;fill:#d7deef}.num{font:bold 40px monospace;fill:#fff4df}@media(prefers-reduced-motion:reduce){.snake{display:none}.food{opacity:1!important}}</style>
-<rect width="960" height="320" rx="18" fill="#10152e"/>
+<rect width="960" height="420" rx="18" fill="#10152e"/>
 <path fill="#f36370" d="M37 24h7v4h4v8h-4v4h-8v-4h-4v-8h5z"/><path fill="#8bf5c5" d="M41 23v-5h9v3h-4v2z"/>
 <text x="60" y="39" font-size="20" font-weight="bold">GitHub · 近 365 天</text>
 <text x="928" y="39" text-anchor="end" font-size="17">2025-12-19 — 2026-12-18</text>
-<g text-anchor="middle"><text class="num" x="132" y="95">7</text><text x="132" y="125" font-size="19">贡献次数</text></g>
-<g text-anchor="middle"><text class="num" x="364" y="95">5</text><text x="364" y="125" font-size="19">活跃天数</text></g>
-<path d="M248 66v58" stroke="#373664"/>
-<g text-anchor="middle"><text class="num" x="596" y="95">1</text><text x="596" y="125" font-size="19">最长连续天数</text></g>
-<path d="M480 66v58" stroke="#373664"/>
-<g text-anchor="middle"><text class="num" x="828" y="95">3</text><text x="828" y="125" font-size="19">单日最高贡献</text></g>
-<path d="M712 66v58" stroke="#373664"/>
+<g transform="translate(132 0)" text-anchor="middle"><text class="num" y="95">0</text><text y="125" font-size="21">累计 Stars</text></g>
+<g transform="translate(364 0)" text-anchor="middle"><text class="num" y="95">2</text><text y="125" font-size="21">Commits</text></g>
+<path d="M248 66v58m0 42v58" stroke="#373664"/>
+<g transform="translate(596 0)" text-anchor="middle"><text class="num" y="95">0</text><text y="125" font-size="21">PR</text></g>
+<path d="M480 66v58m0 42v58" stroke="#373664"/>
+<g transform="translate(828 0)" text-anchor="middle"><text class="num" y="95">7</text><text y="125" font-size="21">贡献次数</text></g>
+<path d="M712 66v58m0 42v58" stroke="#373664"/>
+<g transform="translate(132 100)" text-anchor="middle"><text class="num" y="95">0</text><text y="125" font-size="21">当前连续天数</text></g>
+<g transform="translate(364 100)" text-anchor="middle"><text class="num" y="95">1</text><text y="125" font-size="21">最长连续天数</text></g>
+<g transform="translate(596 100)" text-anchor="middle"><text class="num" y="95">5</text><text y="125" font-size="21">活跃天数</text></g>
+<g transform="translate(828 100)" text-anchor="middle"><text class="num" y="95">3</text><text y="125" font-size="21">单日最高贡献</text></g>
+<path d="M32 145h896" stroke="#373664"/><g transform="translate(0 100)">
 <rect x="32" y="243" width="12" height="12" rx="3" fill="#2a3352"/>
 <rect x="32" y="260" width="12" height="12" rx="3" fill="#2a3352"/>
 <rect x="49" y="158" width="12" height="12" rx="3" fill="#2a3352"/>
@@ -390,4 +395,4 @@
 <g><rect x="-8" y="-8" width="16" height="16" rx="5" fill="#74e3ad"/><animateMotion begin="-36.720s" dur="36.89s" rotate="auto" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
 <g><rect x="-8" y="-8" width="16" height="16" rx="5" fill="#8bf5c5"/><animateMotion begin="-36.805s" dur="36.89s" rotate="auto" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
 <g><rect x="-8" y="-8" width="16" height="16" rx="5" fill="#b2ffda"/><path fill="#10152e" d="M2 -5h3v3H2zM2 2h3v3H2z"/><animateMotion begin="-36.890s" dur="36.89s" rotate="auto" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
-</g></svg>
+</g></g></svg>
